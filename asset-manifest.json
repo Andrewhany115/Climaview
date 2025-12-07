@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Climaview/static/css/main.9b0d4b5c.css",
+    "main.js": "/Climaview/static/js/main.edbc2bf3.js",
+    "index.html": "/Climaview/index.html",
+    "main.9b0d4b5c.css.map": "/Climaview/static/css/main.9b0d4b5c.css.map",
+    "main.edbc2bf3.js.map": "/Climaview/static/js/main.edbc2bf3.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.9b0d4b5c.css",
+    "static/js/main.edbc2bf3.js"
+  ]
+}
